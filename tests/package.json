@@ -12,7 +12,7 @@
     "test:e2e": "vitest run tests/e2e"
   },
   "devDependencies": {
-    "vitest": "^1.0.0",
+    "vitest": "^4.1.10",
     "@vitest/ui": "^1.0.0",
     "@vitest/coverage-v8": "^1.0.0"
   }
